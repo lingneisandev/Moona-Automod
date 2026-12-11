@@ -93,7 +93,7 @@ const context = {
 
 registerEvents(client, context);
 
-const PREFIX = process.env.PREFIX || '&';
+const PREFIX = process.env.PREFIX || 'M-';
 
 function cmdMention(name, subcommand) {
   const id = commandMap.get(name);
